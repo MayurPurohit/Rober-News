@@ -1,0 +1,95 @@
+scenes.png
+size:2016,1452
+filter:Linear,Linear
+pma:true
+1
+bounds:2,335,800,507
+2
+bounds:804,2,800,507
+3
+bounds:1507,650,800,507
+rotate:90
+bag
+bounds:804,700,130,142
+offsets:2,2,134,146
+bagFront
+bounds:1507,554,95,94
+belt
+bounds:1598,513,48,14
+offsets:2,2,52,18
+bgLoop
+bounds:2,844,978,606
+offsets:2,2,982,610
+body
+bounds:804,587,111,100
+rotate:90
+ear
+bounds:1904,624,23,24
+offsets:2,2,27,28
+effect
+bounds:2,55,400,278
+effectMid
+bounds:404,124,286,209
+offsets:9,0,300,209
+filter
+bounds:1648,127,400,263
+rotate:90
+head
+bounds:906,631,61,67
+offsets:2,2,65,71
+l arm1
+bounds:906,588,45,41
+offsets:2,2,49,45
+l arm2
+bounds:1811,620,30,28
+offsets:2,2,34,32
+l hand
+bounds:1843,622,30,26
+offsets:2,2,34,30
+l leg1 copy
+bounds:804,517,82,68
+offsets:2,2,86,72
+l leg2 copy
+bounds:1507,512,89,40
+offsets:2,2,93,44
+l shoe copy
+bounds:1604,529,57,62
+offsets:0,1,57,63
+rotate:90
+lglove
+bounds:1904,599,23,23
+offsets:2,2,27,27
+palvis
+bounds:1762,619,47,29
+offsets:2,2,51,33
+r arm1
+bounds:936,765,41,77
+offsets:2,2,45,81
+r arm2
+bounds:936,719,44,39
+offsets:2,2,48,43
+rotate:90
+r glove
+bounds:1875,622,26,27
+offsets:2,2,30,31
+rotate:90
+r hand
+bounds:953,598,31,26
+offsets:2,2,35,30
+rotate:90
+r leg1
+bounds:1604,588,89,60
+offsets:2,2,93,64
+r leg2
+bounds:888,512,49,84
+offsets:2,2,53,89
+rotate:90
+r shoe
+bounds:1695,602,65,46
+recording
+bounds:982,511,939,523
+offsets:2,2,943,527
+rotate:90
+shadow
+bounds:888,563,90,22
+offsets:12,5,107,34

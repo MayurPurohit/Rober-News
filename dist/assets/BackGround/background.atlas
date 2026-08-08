@@ -1,0 +1,25 @@
+background.png
+size:1627,841
+filter:Linear,Linear
+pma:true
+Leaf 13
+bounds:814,347,68,78
+offsets:2,2,72,82
+Leaf 14
+bounds:898,462,53,91
+offsets:2,2,57,95
+rotate:90
+Leaf 3
+bounds:814,427,82,88
+offsets:2,2,86,92
+_char
+bounds:1624,838,1,1
+backLoop
+bounds:2,2,810,513
+wave1.1
+bounds:2,590,1620,94
+offsets:0,33,1620,177
+wave1.2
+bounds:2,686,1620,153
+wave1.3
+bounds:2,517,1620,71

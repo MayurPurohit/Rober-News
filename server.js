@@ -48,7 +48,7 @@ const GET_ROUND_ID = () => {
     roundId = generateRoundId();
     roundStatus = true;
     betStatus = true;
-    betTime = 7;
+    betTime = 8;
     showCounter = false;
 
     data.type = "roundStarts";
